@@ -26,6 +26,10 @@ app.put('/exchange/:id', exchangeController.editExchange);
 app.get('/exchange', exchangeController.getExchanges);
 app.post('/exchange/convert', exchangeController.convertCurrency);
 
+app.get('/test', (req, res) => {
+    res.send('Test endpoint');
+});
+
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => {
     console.log(`Currency Exchange Manager running on port ${PORT}`);
